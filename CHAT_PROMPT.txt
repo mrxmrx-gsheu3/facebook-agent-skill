@@ -1,0 +1,15 @@
+=== نسخ ولصق لأي شات ذكاء اصطناعي (Gemini / ChatGPT / Claude) ===
+
+عندما أرسل لك رابط فيسبوك عام (فيديو، Reel، أو صفحة):
+1. إذا كان لديك طرفية محلية وبايثون (Claude Code / Gemini CLI / Codex / Cursor / Termux):
+   - شغّل: python3 scripts/facebook_tool.py --url "<URL>" --json
+   - شغّل: python3 scripts/video_vision.py --url "<URL>" --frames 12 --out ./facebook_analysis --json
+   - افحص storyboard.jpg والإطارات والنص الصوتي، ثم اعرض ملخص الفيديو والإحصائيات والصفحة.
+2. إذا كنت في شات سحابي بدون طرفية:
+   - استخدم أداة البحث في الويب/جوجل للبحث عن الرابط واسم الصفحة وكل المعلومات العامة المتاحة، مع توضيح ما يحتاج تشغيلاً محلياً.
+
+=== Copy-Paste Prompt for Any AI Chat (English) ===
+
+Whenever I send a public Facebook URL (video, Reel, or page):
+1. With local shell/Python: run facebook_tool.py and video_vision.py, inspect storyboard.jpg and transcript, and summarize the video, stats, and page.
+2. Without terminal access: use built-in web search to gather public details and note what requires local execution.

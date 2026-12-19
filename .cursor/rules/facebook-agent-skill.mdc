@@ -1,0 +1,10 @@
+---
+description: Analyze public Facebook videos, Reels, posts, and pages.
+globs:
+alwaysApply: false
+---
+
+When the user sends a public Facebook URL (`facebook.com`, `fb.watch`, `/reel/`):
+1. Run `python3 scripts/facebook_tool.py --url "<URL>" --json`.
+2. Run `python3 scripts/video_vision.py --url "<URL>" --frames 12 --out ./facebook_analysis --json`.
+3. Inspect `./facebook_analysis/storyboard.jpg` and `analysis.json` (`transcript.text`) and return a full summary.
